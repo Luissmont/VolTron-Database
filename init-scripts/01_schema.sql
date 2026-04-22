@@ -17,6 +17,7 @@ CREATE TABLE components (
     voltage_max NUMERIC(5,2) NOT NULL,
     current_draw_ma INTEGER NOT NULL DEFAULT 0,
     max_supply_ma INTEGER DEFAULT 0, 
+    price_usd DECIMAL(10,2) NOT NULL DEFAULT 0.00,
     is_active BOOLEAN DEFAULT TRUE,
     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
 );
